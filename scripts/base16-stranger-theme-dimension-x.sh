@@ -6,12 +6,12 @@
 export BASE16_THEME=stranger-theme-dimension-x
 
 color00="1e/1a/1a" # Base 00 - Black
-color01="ff/55/aa" # Base 08 - Red
-color02="8b/73/55" # Base 0B - Green
-color03="bc/a8/9f" # Base 0A - Yellow
+color01="ff/6b/6b" # Base 08 - Red
+color02="8f/ae/7e" # Base 0B - Green
+color03="d1/9a/66" # Base 0A - Yellow
 color04="c6/78/dd" # Base 0D - Blue
-color05="e0/6c/75" # Base 0E - Magenta
-color06="d1/9a/66" # Base 0C - Cyan
+color05="ff/55/aa" # Base 0E - Magenta
+color06="7f/b5/b0" # Base 0C - Cyan
 color07="e8/d5/d5" # Base 05 - White
 color08="9a/7c/7c" # Base 03 - Bright Black
 color09="$color01" # Base 08 - Bright Red
@@ -141,12 +141,12 @@ if [ -n "$TINTED_SHELL_ENABLE_BASE16_VARS" ] || [ -n "$BASE16_SHELL_ENABLE_VARS"
   export BASE16_COLOR_05_HEX="e8d5d5"
   export BASE16_COLOR_06_HEX="f4e1e1"
   export BASE16_COLOR_07_HEX="ffffff"
-  export BASE16_COLOR_08_HEX="ff55aa"
+  export BASE16_COLOR_08_HEX="ff6b6b"
   export BASE16_COLOR_09_HEX="ff6b6b"
-  export BASE16_COLOR_0A_HEX="bca89f"
-  export BASE16_COLOR_0B_HEX="8b7355"
-  export BASE16_COLOR_0C_HEX="d19a66"
+  export BASE16_COLOR_0A_HEX="d19a66"
+  export BASE16_COLOR_0B_HEX="8fae7e"
+  export BASE16_COLOR_0C_HEX="7fb5b0"
   export BASE16_COLOR_0D_HEX="c678dd"
-  export BASE16_COLOR_0E_HEX="e06c75"
+  export BASE16_COLOR_0E_HEX="ff55aa"
   export BASE16_COLOR_0F_HEX="d74343"
 fi

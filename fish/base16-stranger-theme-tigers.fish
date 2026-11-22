@@ -8,9 +8,9 @@ set -l color00 "18/1e/18" # Base 00 - Black
 set -l color01 "cc/66/66" # Base 08 - Red
 set -l color02 "b5/bd/68" # Base 0B - Green
 set -l color03 "f0/c6/74" # Base 0A - Yellow
-set -l color04 "b2/94/bb" # Base 0D - Blue
-set -l color05 "ff/7f/2a" # Base 0E - Magenta
-set -l color06 "81/a2/be" # Base 0C - Cyan
+set -l color04 "81/a2/be" # Base 0D - Blue
+set -l color05 "b2/94/bb" # Base 0E - Magenta
+set -l color06 "8a/be/b7" # Base 0C - Cyan
 set -l color07 "f5/f5/f5" # Base 05 - White
 set -l color08 "75/89/75" # Base 03 - Bright Black
 set -l color09 "$color01" # Base 08 - Bright Red
@@ -186,8 +186,8 @@ if test -n "$TINTED_SHELL_ENABLE_BASE16_VARS"; or test -n "$BASE16_SHELL_ENABLE_
   set -gx BASE16_COLOR_09_HEX "de935f"
   set -gx BASE16_COLOR_0A_HEX "f0c674"
   set -gx BASE16_COLOR_0B_HEX "b5bd68"
-  set -gx BASE16_COLOR_0C_HEX "81a2be"
-  set -gx BASE16_COLOR_0D_HEX "b294bb"
-  set -gx BASE16_COLOR_0E_HEX "ff7f2a"
+  set -gx BASE16_COLOR_0C_HEX "8abeb7"
+  set -gx BASE16_COLOR_0D_HEX "81a2be"
+  set -gx BASE16_COLOR_0E_HEX "b294bb"
   set -gx BASE16_COLOR_0F_HEX "b66b37"
 end

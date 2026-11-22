@@ -8,17 +8,17 @@ set -l color00 "18/1e/18" # Base 00 - Black
 set -l color01 "cc/66/66" # Base 08 - Red
 set -l color02 "b5/bd/68" # Base 0B - Green
 set -l color03 "f0/c6/74" # Base 0A - Yellow
-set -l color04 "b2/94/bb" # Base 0D - Blue
-set -l color05 "ff/7f/2a" # Base 0E - Magenta
-set -l color06 "81/a2/be" # Base 0C - Cyan
+set -l color04 "81/a2/be" # Base 0D - Blue
+set -l color05 "b2/94/bb" # Base 0E - Magenta
+set -l color06 "8a/be/b7" # Base 0C - Cyan
 set -l color07 "f5/f5/f5" # Base 05 - White
 set -l color08 "75/89/75" # Base 03 - Bright Black
 set -l color09 "ea/84/84" # Base 12 - Bright Red
 set -l color10 "d3/db/86" # Base 14 - Bright Green
 set -l color11 "ff/e4/92" # Base 13 - Bright Yellow
-set -l color12 "d0/b2/d9" # Base 16 - Bright Blue
-set -l color13 "ff/9d/48" # Base 17 - Bright Magenta
-set -l color14 "9f/c0/dc" # Base 15 - Bright Cyan
+set -l color12 "9f/c0/dc" # Base 16 - Bright Blue
+set -l color13 "d0/b2/d9" # Base 17 - Bright Magenta
+set -l color14 "a8/dc/d5" # Base 15 - Bright Cyan
 set -l color15 "ff/ff/ff" # Base 07 - Bright White
 set -l color16 "de/93/5f" # Base 09
 set -l color17 "b6/6b/37" # Base 0F
@@ -186,8 +186,8 @@ if test -n "$TINTED_SHELL_ENABLE_BASE24_VARS"; or test -n "$BASE24_SHELL_ENABLE_
   set -gx BASE24_COLOR_09_HEX "de935f"
   set -gx BASE24_COLOR_0A_HEX "f0c674"
   set -gx BASE24_COLOR_0B_HEX "b5bd68"
-  set -gx BASE24_COLOR_0C_HEX "81a2be"
-  set -gx BASE24_COLOR_0D_HEX "b294bb"
-  set -gx BASE24_COLOR_0E_HEX "ff7f2a"
+  set -gx BASE24_COLOR_0C_HEX "8abeb7"
+  set -gx BASE24_COLOR_0D_HEX "81a2be"
+  set -gx BASE24_COLOR_0E_HEX "b294bb"
   set -gx BASE24_COLOR_0F_HEX "b66b37"
 end

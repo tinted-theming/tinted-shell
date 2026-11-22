@@ -5,20 +5,20 @@
 # Template author: Tinted Theming (https://github.com/tinted-theming)
 
 set -l color00 "1e/1a/1a" # Base 00 - Black
-set -l color01 "ff/55/aa" # Base 08 - Red
-set -l color02 "8b/73/55" # Base 0B - Green
-set -l color03 "bc/a8/9f" # Base 0A - Yellow
+set -l color01 "ff/6b/6b" # Base 08 - Red
+set -l color02 "8f/ae/7e" # Base 0B - Green
+set -l color03 "d1/9a/66" # Base 0A - Yellow
 set -l color04 "c6/78/dd" # Base 0D - Blue
-set -l color05 "e0/6c/75" # Base 0E - Magenta
-set -l color06 "d1/9a/66" # Base 0C - Cyan
+set -l color05 "ff/55/aa" # Base 0E - Magenta
+set -l color06 "7f/b5/b0" # Base 0C - Cyan
 set -l color07 "e8/d5/d5" # Base 05 - White
 set -l color08 "9a/7c/7c" # Base 03 - Bright Black
-set -l color09 "ff/73/c8" # Base 12 - Bright Red
-set -l color10 "a9/91/73" # Base 14 - Bright Green
-set -l color11 "da/c6/bd" # Base 13 - Bright Yellow
+set -l color09 "ff/89/89" # Base 12 - Bright Red
+set -l color10 "ad/cc/9c" # Base 14 - Bright Green
+set -l color11 "ef/b8/84" # Base 13 - Bright Yellow
 set -l color12 "e4/96/fb" # Base 16 - Bright Blue
-set -l color13 "fe/8a/93" # Base 17 - Bright Magenta
-set -l color14 "ef/b8/84" # Base 15 - Bright Cyan
+set -l color13 "ff/73/c8" # Base 17 - Bright Magenta
+set -l color14 "9d/d3/ce" # Base 15 - Bright Cyan
 set -l color15 "ff/ff/ff" # Base 07 - Bright White
 set -l color16 "ff/6b/6b" # Base 09
 set -l color17 "d7/43/43" # Base 0F
@@ -182,12 +182,12 @@ if test -n "$TINTED_SHELL_ENABLE_BASE24_VARS"; or test -n "$BASE24_SHELL_ENABLE_
   set -gx BASE24_COLOR_05_HEX "e8d5d5"
   set -gx BASE24_COLOR_06_HEX "f4e1e1"
   set -gx BASE24_COLOR_07_HEX "ffffff"
-  set -gx BASE24_COLOR_08_HEX "ff55aa"
+  set -gx BASE24_COLOR_08_HEX "ff6b6b"
   set -gx BASE24_COLOR_09_HEX "ff6b6b"
-  set -gx BASE24_COLOR_0A_HEX "bca89f"
-  set -gx BASE24_COLOR_0B_HEX "8b7355"
-  set -gx BASE24_COLOR_0C_HEX "d19a66"
+  set -gx BASE24_COLOR_0A_HEX "d19a66"
+  set -gx BASE24_COLOR_0B_HEX "8fae7e"
+  set -gx BASE24_COLOR_0C_HEX "7fb5b0"
   set -gx BASE24_COLOR_0D_HEX "c678dd"
-  set -gx BASE24_COLOR_0E_HEX "e06c75"
+  set -gx BASE24_COLOR_0E_HEX "ff55aa"
   set -gx BASE24_COLOR_0F_HEX "d74343"
 end

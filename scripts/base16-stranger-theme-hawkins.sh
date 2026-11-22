@@ -9,8 +9,8 @@ color00="2c/22/18" # Base 00 - Black
 color01="bf/61/6a" # Base 08 - Red
 color02="a3/be/8c" # Base 0B - Green
 color03="eb/cb/8b" # Base 0A - Yellow
-color04="b4/8e/ad" # Base 0D - Blue
-color05="d4/a5/74" # Base 0E - Magenta
+color04="81/a1/c1" # Base 0D - Blue
+color05="b4/8e/ad" # Base 0E - Magenta
 color06="88/c0/d0" # Base 0C - Cyan
 color07="e8/dc/c8" # Base 05 - White
 color08="9e/87/66" # Base 03 - Bright Black
@@ -146,7 +146,7 @@ if [ -n "$TINTED_SHELL_ENABLE_BASE16_VARS" ] || [ -n "$BASE16_SHELL_ENABLE_VARS"
   export BASE16_COLOR_0A_HEX="ebcb8b"
   export BASE16_COLOR_0B_HEX="a3be8c"
   export BASE16_COLOR_0C_HEX="88c0d0"
-  export BASE16_COLOR_0D_HEX="b48ead"
-  export BASE16_COLOR_0E_HEX="d4a574"
+  export BASE16_COLOR_0D_HEX="81a1c1"
+  export BASE16_COLOR_0E_HEX="b48ead"
   export BASE16_COLOR_0F_HEX="a85f48"
 fi
