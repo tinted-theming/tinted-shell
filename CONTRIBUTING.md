@@ -21,7 +21,7 @@ automatically.
 1. Clone [tinted-schemes]
 1. Install [tinted-builder-rust]
 1. Execute `tinted-builder-rust build tinted-shell` with 
-  - `--schemes-dir` arg - provide `/path/to/tinted-scehemes`
+  - `--schemes-dir` arg - provide `/path/to/tinted-schemes`
 
 ```shell
 tinted-builder-rust build /path/to/tinted-shell \
