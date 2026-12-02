@@ -108,7 +108,7 @@ look at the [Tinted8] Styling Guidelines for more styling information.
 ## Troubleshooting
 
 Run the included **colortest** script and check that your colour
-assignments appear correct. If your teminal does not support the setting
+assignments appear correct. If your terminal does not support the setting
 of colours in within the 256 colorspace (e.g. Apple Terminal), colours
 17 to 21 will appear blue.
 
@@ -117,7 +117,7 @@ of colours in within the 256 colorspace (e.g. Apple Terminal), colours
 If `colortest` is run without any arguments e.g. `./colortest` the hex
 values shown will correspond to the currently set theme. If you'd like
 to see the hex values for a particular scheme pass the file name of the
-theme name as the arguement e.g. `./colortest base16-mocha`.
+theme name as the argument e.g. `./colortest base16-mocha`.
 
 ## Contributing
 
